@@ -1,152 +1,281 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>ShopEase E-Commerce</title>
-<link rel="stylesheet" href="style.css">
-<link rel="stylesheet"
-href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShopEasy - E-Commerce Website</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
+
 <header>
-<nav class="navbar">
-<div class="logo">ShopEase</div>
 
-<ul class="nav-links">
-<li><a href="#">Home</a></li>
-<li><a href="#products">Products</a></li>
-<li><a href="#about">About</a></li>
-<li><a href="#contact">Contact</a></li>
-</ul>
+    <div class="logo">
+        <h2>ShopEasy</h2>
+    </div>
 
-<div class="nav-icons">
-<input type="text" id="searchInput" placeholder="Search products...">
-<i class="fas fa-shopping-cart"></i>
-<span id="cart-count">0</span>
-</div>
-</nav>
+    <nav>
+        <a href="#">Home</a>
+        <a href="#category">Categories</a>
+        <a href="#products">Products</a>
+        <a href="#offers">Offers</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <div class="search-box">
+        <input type="text" id="search" placeholder="Search Products">
+    </div>
+
 </header>
 
+
+
 <section class="hero">
-<div class="hero-content">
-<h1>Welcome to ShopEase</h1>
-<p>Discover the latest trends and products.</p>
-<button>Shop Now</button>
-</div>
+
+    <h1>Welcome to ShopEasy</h1>
+
+    <p>Discover Amazing Deals Every Day</p>
+
+    <button>Shop Now</button>
+
 </section>
 
-<section class="categories">
-<h2>Categories</h2>
 
-<div class="category-buttons">
-<button onclick="filterProducts('all')">All</button>
-<button onclick="filterProducts('electronics')">Electronics</button>
-<button onclick="filterProducts('fashion')">Fashion</button>
-<button onclick="filterProducts('shoes')">Shoes</button>
-</div>
+
+<section class="categories" id="category">
+
+    <h2>Shop By Category</h2>
+
+    <div class="category-list">
+
+        <button>Electronics</button>
+
+        <button>Fashion</button>
+
+        <button>Mobiles</button>
+
+        <button>Home</button>
+
+        <button>Sports</button>
+
+        <button>Books</button>
+
+    </div>
+
 </section>
 
-<section id="products">
-<h2>Featured Products</h2>
 
-<div class="product-container" id="product-container">
 
-<div class="product-card electronics">
-<img src="smartphone.jpg">
-<h3>Smartphone</h3>
-<p>Rs.69999</p>
-<button onclick="addToCart()">Add to Cart</button>
+<section class="products" id="products">
+
+<div class="card">
+<img src="wireless.jpg" >
+<h3>Wireless Headphones</h3>
+<p>₹2,499</p>
+<button onclick="addCart('Wireless Headphones',2499)">
+Add To Cart
+</button>
 </div>
 
-<div class="product-card fashion">
-<img src="tshirt.jpeg">
-<h3>T-Shirt</h3>
-<p>Rs.900</p>
-<button onclick="addToCart()">Add to Cart</button>
+<div class="card">
+<img src="smartwatch.jpg">
+<h3>Smart Watch</h3>
+<p>₹3,999</p>
+<button onclick="addCart('Smart Watch',3999)">
+Add To Cart
+</button>
 </div>
 
-<div class="product-card shoes">
-<img src="runningshoes.jpg">
-<h3>Running Shoes</h3>
-<p>Rs.499</p>
-<button onclick="addToCart()">Add to Cart</button>
+<div class="card">
+<img src="bluetooth speaker.jpg">
+<h3>Bluetooth Speaker</h3>
+<p>₹1,799</p>
+<button onclick="addCart('Bluetooth Speaker',1799)">
+Add To Cart
+</button>
 </div>
 
-<div class="product-card electronics">
-<img src="headphone.jpg">
-<h3>Headphones</h3>
-<p>Rs.349</p>
-<button onclick="addToCart()">Add to Cart</button>
+<div class="card">
+<img src="laptop.jpg">
+<h3>Laptop Backpack</h3>
+<p>₹1,299</p>
+<button onclick="addCart('Laptop Backpack',1299)">
+Add To Cart
+</button>
 </div>
 
-<div class="product-card fashion">
-<img src="jacket.jpg">
-<h3>Jacket</h3>
-<p>Rs.689</p>
-<button onclick="addToCart()">Add to Cart</button>
+<div class="card">
+<img src="gaming mouse.jpg">
+<h3>Gaming Mouse</h3>
+<p>₹999</p>
+<button onclick="addCart('Gaming Mouse',999)">
+Add To Cart
+</button>
 </div>
 
-<div class="product-card shoes">
-<img src="sportshoes.jpg">
-<h3>Sports Shoes</h3>
-<p>Rs.420</p>
-<button onclick="addToCart()">Add to Cart</button>
+<div class="card">
+<img src="keyboard.jpg">
+<h3>Keyboard</h3>
+<p>₹1,499</p>
+<button onclick="addCart('Keyboard',1499)">
+Add To Cart
+</button>
 </div>
 
-</div>
 </section>
 
-<section id="about" class="about">
-<h2>About Us</h2>
+
+
+<section class="offers" id="offers">
+
+<h2>Today's Offers</h2>
+
+<div class="offer-box">
+
+<div class="offer">
+<h3>Flat 40% OFF</h3>
+<p>On Electronics</p>
+</div>
+
+<div class="offer">
+<h3>Buy 1 Get 1</h3>
+<p>Fashion Products</p>
+</div>
+
+<div class="offer">
+<h3>Free Delivery</h3>
+<p>Orders Above ₹999</p>
+</div>
+
+</div>
+
+</section>
+
+
+
+<section class="cart">
+
+<h2>Your Shopping Cart</h2>
+
+<ul id="cartList">
+
+</ul>
+
+<h3>Total Price : ₹ <span id="total">0</span></h3>
+
+<button onclick="checkout()">
+Checkout
+</button>
+
+<button onclick="clearCart()">
+Clear Cart
+</button>
+
+</section>
+
+
+
+<section class="about" id="about">
+
+<h2>About ShopEasy</h2>
+
 <p>
-ShopEase is a modern online shopping platform that offers
-quality products at affordable prices. We provide fast delivery,
-secure payments, and excellent customer support.
+
+ShopEasy is a modern online shopping platform that offers
+quality products at affordable prices. Our mission is to
+provide customers with a secure, reliable, and enjoyable
+shopping experience. Browse a wide range of products,
+discover exciting offers, and shop with confidence.
+
 </p>
+
 </section>
 
-<section id="contact" class="contact">
+<!-- Customer Reviews -->
+
+<section class="reviews">
+
+<h2>Customer Reviews</h2>
+
+<div class="review-box">
+
+<div class="review">
+<h3>Rahul</h3>
+<p>⭐⭐⭐⭐⭐</p>
+<p>Excellent quality products and fast delivery.</p>
+</div>
+
+<div class="review">
+<h3>Priya</h3>
+<p>⭐⭐⭐⭐</p>
+<p>Affordable prices and a very easy shopping experience.</p>
+</div>
+
+<div class="review">
+<h3>Arun</h3>
+<p>⭐⭐⭐⭐⭐</p>
+<p>Highly recommended for online shopping.</p>
+</div>
+
+</div>
+
+</section>
+
+
+
+<section class="contact" id="contact">
+
 <h2>Contact Us</h2>
 
 <form>
-<input type="text" placeholder="Your Name">
-<input type="email" placeholder="Your Email">
-<textarea placeholder="Message"></textarea>
-<button type="submit">Send Message</button>
+
+<input
+type="text"
+placeholder="Enter Your Name"
+required>
+
+<input
+type="email"
+placeholder="Enter Your Email"
+required>
+
+<textarea
+placeholder="Write Your Message">
+</textarea>
+
+<button type="submit">
+Send Message
+</button>
+
 </form>
 
 </section>
 
+
+
 <footer>
-<div class="footer-content">
-<div>
-<h3>ShopEase</h3>
-<p>Your trusted online shopping destination.</p>
-</div>
 
-<div>
-<h3>Quick Links</h3>
-<ul>
-<li>Home</li>
-<li>Products</li>
-<li>About</li>
-<li>Contact</li>
-</ul>
-</div>
+<h3>ShopEasy</h3>
 
-<div>
-<h3>Follow Us</h3>
-<i class="fab fa-facebook"></i>
-<i class="fab fa-instagram"></i>
-<i class="fab fa-twitter"></i>
-</div>
-</div>
+<p>
 
-<p class="copyright">
-© 2026 ShopEase. All Rights Reserved.
+Email : support@shopeasy.com
+
+</p>
+
+<p>
+
+Phone : +91 9876543210
+
+</p>
+
+<p>
+
+© 2026 ShopEasy. All Rights Reserved.
+
 </p>
 
 </footer>
